@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        h2{
+            background-color: aqua;
+            color:blue;
+            padding: 15px 60px;/* top and bottom =15px gap  left and right=60px gap remiander all gap right*/
+            border-radius: 15px;
+            border: solid 4px blue;/*types=dashed,doted,doubled,solid*/
+            border-left:dashed 4px black;
+            margin-left: 50px;
+        }
+        h3{
+            background-color: aqua;
+            color:brown;
+            padding:30px 60px 30px 50px;/*top,right,bottom,left*/
+            border-radius: 15px;
+            border: dashed 7px blue;
+            margin-left:50px;
+            margin-top: 50px;
+
+        }
+        #d{
+            height:200px;
+            width:200px;
+            border: 4px solid blue;
+            padding:20px;
+            box-sizing:content-box;/* without write by default content box*/
+           /* box size increases if you give any padding,border*/
+          
+        }
+        #h{
+
+            height:200px;
+            width:200px;
+            border: 4px solid blue;
+            padding:20px;
+            box-sizing:border-box;/*box size fixed when you you give any,border,padding*/
+
+        }
+        .d{
+            margin-top:20px;
+        }
+
+
+
+    </style>
+</head>
+<body>
+    <h2>Deepthi</h2>
+    <h3> Hello</h3>
+    <div class="d" id="d">
+        Deepthi
+    </div>
+    <div class="d" id="h">
+        Hello
+    </div>
+
+    
+</body>
+</html>

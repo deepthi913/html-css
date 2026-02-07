@@ -1,0 +1,217 @@
+1️⃣ CSS Basics (Must-Know)
+
+How to add CSS
+
+Inline
+
+Internal
+
+External
+
+Selectors
+
+Element (p)//completed
+
+Class (.box)
+
+ID (#main)
+
+Group & universal (*)
+
+Comments
+
+Colors
+
+Names, HEX, RGB, HSL
+
+2️⃣ Box Model (VERY IMPORTANT 🔥)
+
+This decides layout 80% of the time.
+
+content
+
+padding
+
+border
+
+margin
+
+box-sizing: border-box
+
+outline
+
+3️⃣ Text & Fonts
+
+font-family
+
+font-size
+
+font-weight
+
+font-style
+
+text-align
+
+text-transform
+
+letter-spacing
+
+line-height
+
+text-decoration
+
+4️⃣ Backgrounds & Borders
+
+background-color
+
+background-image
+
+background-repeat
+
+background-position
+
+background-size
+
+border
+
+border-radius
+
+box-shadow
+
+5️⃣ Display & Visibility
+
+This controls how elements behave.
+
+display
+
+block
+
+inline
+
+inline-block
+
+none
+
+visibility
+
+opacity
+
+6️⃣ Positioning (Confusing but CRUCIAL ⚠️)
+
+Learn this well 👇
+
+position
+
+static
+
+relative
+
+absolute
+
+fixed
+
+sticky
+
+top, right, bottom, left
+
+z-index
+
+7️⃣ Flexbox (🔥 MOST IMPORTANT)
+
+Used everywhere in modern websites.
+
+Learn:
+
+display: flex
+
+flex-direction
+
+justify-content
+
+align-items
+
+align-content
+
+flex-wrap
+
+gap
+
+flex-grow, flex-shrink, flex-basis
+
+👉 Master this = layouts become easy.
+
+8️⃣ CSS Grid (Advanced Layout)
+
+Best for 2D layouts (rows + columns).
+
+Key concepts:
+
+display: grid
+
+grid-template-columns
+
+grid-template-rows
+
+gap
+
+grid-area
+
+place-items
+
+9️⃣ Responsive Design 📱💻
+
+Your site must work on mobile.
+
+Learn:
+
+@media queries
+
+Mobile-first design
+
+%, vw, vh
+
+max-width
+
+Responsive images
+
+🔟 Pseudo Classes & Elements
+
+Make UI interactive ✨
+
+:hover
+
+:active
+
+:focus
+
+:nth-child()
+
+::before
+
+::after
+
+1️⃣1️⃣ Transitions & Animations
+
+For smooth effects 💫
+
+transition
+
+transition-delay
+
+@keyframes
+
+animation-name
+
+animation-duration
+
+1️⃣2️⃣ CSS Variables & Advanced
+
+CSS variables (--main-color)
+
+calc()
+
+overflow
+
+object-fit
+
+cursor

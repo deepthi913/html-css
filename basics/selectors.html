@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+       .d > p{
+            color:aquamarine;/* only direct tag*/
+
+        }
+        .i p{
+            color: red;/* all tags*/
+        }
+        #sib p+h2{
+            color:blueviolet;/* only applys after p tag one h2 */
+        }
+        #si p~h2{
+            color:aqua;/* it applies after p tage all h2*/
+
+        }
+
+
+    </style>
+</head>
+<body>
+    <div class="d">
+        <p>Hi deepthi</p><!--direct tag in side the div-->
+        <h1>
+            <p>Hello</p><!--in direct tage inside the div-->
+        </h1>
+    </div>
+
+    <div class="i">
+        <p>Hi deepthi</p><!--direct tag in side the div-->
+        <h1>
+            <p>Hello</p><!--in direct tage inside the div-->
+        </h1>
+    </div>
+
+    <div id="sib">
+        <p>Siva</p>
+        <h2>Deepthi</h2>
+        <h2>de</h2>
+    </div>
+
+    <div id="si">
+        <p>Siva</p>
+        <h2>Deepthi</h2>
+        <h2>de</h2>
+    </div>
+    
+</body>
+</html>
+
+
+
+
+<!-- 
+1️⃣ Adjacent Sibling Selector (+)
+
+Symbol: +
+Meaning: Selects the immediately next sibling only
+
+Example
+h1 + p {
+  color: red;
+}
+
+HTML
+<h1>Title</h1>
+<p>This will be red</p>
+<p>This will NOT be red</p>
+
+
+✅ Only the first <p> right after <h1> is selected.
+
+2️⃣ General Sibling Selector (~)
+
+Symbol: ~
+Meaning: Selects all next siblings of the same parent
+
+Example
+h1 ~ p {
+  color: blue;
+}
+
+HTML
+<h1>Title</h1>
+<p>Blue</p>
+<p>Blue</p>
+<div>Not affected</div>
+<p>Blue</p>
+
+
+✅ All <p> elements after <h1> are selected
+❌ Elements before h1 are ignored
+
+3️⃣ Child vs Sibling (Important Difference)
+
+Many learners confuse these 👀
+
+Selector	Symbol	What it selects
+Child	>	Direct child
+Adjacent sibling	+	Immediate next sibling
+General sibling	~	All next siblings -->
+
+
